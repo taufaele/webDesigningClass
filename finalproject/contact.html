@@ -37,13 +37,14 @@
         <!-- Appointment section with a heading and instructions -->
         <section class="appointment-section" aria-labelledby="appointment-title">
             <h2 id="appointment-title">Request an Appointment</h2>
-            <p>Fill out the form and we will contact you to confirm your appointment.</p>
-            <p class="appointment-privacy-note">We will use your details only to respond to your appointment request.</p>
+            <p>Fill out the form to open your email app with your appointment request.</p>
+            <p class="appointment-privacy-note">Your email app must be configured to send the request.</p>
 
-            <!-- Sends the appointment details to the PHP server-side handler -->
+            <!-- Opens the visitor's email app with the appointment details -->
             <form class="appointment-form"
-                  action="process-appointment.php"
-                  method="post">
+                  action="mailto:elenoa.pomee@gmail.com"
+                  method="post"
+                  enctype="text/plain">
                 <!-- Places the form fields in a two-column layout -->
                 <div class="appointment-fields">
                     <!-- Required name of the person requesting the appointment -->
