@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page metadata, browser settings, and the shared stylesheet -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taufa Auto Care</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<!-- Keeps the page content centered and limits its maximum width -->
+<div class="wrapper">
+
+    <!-- Site name and links to the other pages -->
+    <header>
+        <div class="header-title">
+            <h1>Taufa Auto Care</h1>
+            <p class="tagline">Your Vehicle, Our Responsibility</p>
+        </div>
+
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="service.html">Services</a>
+            <a href="price.html">Prices</a>
+            <a href="location.html">Location</a>
+            <a href="workshop.html">Workshop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main contact page content -->
+    <main>
+
+        <!-- Appointment section with a heading and instructions -->
+        <section class="appointment-section" aria-labelledby="appointment-title">
+            <h2 id="appointment-title">Request an Appointment</h2>
+            <p>Fill out the form and we will contact you to confirm your appointment.</p>
+            <p class="appointment-privacy-note">We will use your details only to respond to your appointment request.</p>
+
+            <!-- Sends the appointment details to the PHP server-side handler -->
+            <form class="appointment-form"
+                  action="process-appointment.php"
+                  method="post">
+                <!-- Places the form fields in a two-column layout -->
+                <div class="appointment-fields">
+                    <!-- Required name of the person requesting the appointment -->
+                    <div class="appointment-field">
+                        <label for="customer-name">Your name</label>
+                        <input type="text" id="customer-name" name="customer_name" autocomplete="name" required>
+                    </div>
+
+                    <!-- Required phone number so the shop can contact the customer -->
+                    <div class="appointment-field">
+                        <label for="customer-phone">Phone number</label>
+                        <input type="tel" id="customer-phone" name="customer_phone" autocomplete="tel" required>
+                    </div>
+
+                    <!-- Customer's preferred appointment date and time -->
+                    <div class="appointment-field">
+                        <label for="appointment-datetime">Preferred date and time</label>
+                        <input type="datetime-local" id="appointment-datetime" name="preferred_datetime" required>
+                    </div>
+
+                    <!-- Customer selects which service they need -->
+                    <div class="appointment-field appointment-service">
+                        <label for="appointment-service">Service needed</label>
+                        <select id="appointment-service" name="service_needed" required>
+                            <option value="">Choose a service</option>
+                            <option value="Tire Change">Tire Change</option>
+                            <option value="Oil Change">Oil Change</option>
+                            <option value="Brake Service">Brake Service</option>
+                            <option value="Battery Replacement">Battery Replacement</option>
+                            <option value="Car Wash">Car Wash</option>
+                            <option value="Engine Diagnostics">Engine Diagnostics</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Submits the request to the server-side handler -->
+                <button class="appointment-submit" type="submit">Request Appointment</button>
+            </form>
+        </section>
+
+ <div class="contact-layout">
+
+            <!-- Contact information -->
+            <div class="content-layout">
+                <div class="description">
+                    <h2>Contact Us</h2>
+
+                    <div class="contact-details">
+                        <p>
+                        If you have questions or need to arrange a service, contact us by phone or email.
+                        You can also use the appointment request form below, and we will get back to you.
+                    </p>
+                        <p><strong>Phone:</strong> <a href="tel:+6768884857">(676) 888-4857</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:elenoa.pomee@gmail.com">elenoa.pomee@gmail.com</a></p>
+                        <p class="contact-hours"><strong>Working Hours:</strong> Monday-Friday, 8:00 AM-5:00 PM. Closed weekends and public holidays.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Elenoa Pomee | CS140 | 2026</p>
+    </footer>
+
+    </div>
+</body>
+</html>
