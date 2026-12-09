@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Page metadata, browser settings, and the shared stylesheet -->
+ 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taufa Auto Care</title>
@@ -11,10 +11,10 @@
 
 <body>
 
-<!-- Keeps the page content centered and limits its maximum width -->
+
 <div class="wrapper">
 
-    <!-- Site name and links to the other pages -->
+  
     <header>
         <div class="header-title">
             <h1>Taufa Auto Care</h1>
@@ -31,41 +31,40 @@
         </nav>
     </header>
 
-    <!-- Main contact page content -->
+   
     <main>
 
-        <!-- Appointment section with a heading and instructions -->
+     
         <section class="appointment-section" aria-labelledby="appointment-title">
             <h2 id="appointment-title">Request an Appointment</h2>
             <p>Fill out the form to open your email app with your appointment request.</p>
             <p class="appointment-privacy-note">Your email app must be configured to send the request.</p>
 
-            <!-- Opens the visitor's email app with the appointment details -->
+         
             <form class="appointment-form"
                   action="mailto:elenoa.pomee@gmail.com"
                   method="post"
                   enctype="text/plain">
-                <!-- Places the form fields in a two-column layout -->
+            
                 <div class="appointment-fields">
-                    <!-- Required name of the person requesting the appointment -->
+                 
                     <div class="appointment-field">
                         <label for="customer-name">Your name</label>
                         <input type="text" id="customer-name" name="customer_name" autocomplete="name" required>
                     </div>
 
-                    <!-- Required phone number so the shop can contact the customer -->
+                  
                     <div class="appointment-field">
                         <label for="customer-phone">Phone number</label>
                         <input type="tel" id="customer-phone" name="customer_phone" autocomplete="tel" required>
                     </div>
 
-                    <!-- Customer's preferred appointment date and time -->
+                
                     <div class="appointment-field">
                         <label for="appointment-datetime">Preferred date and time</label>
                         <input type="datetime-local" id="appointment-datetime" name="preferred_datetime" required>
                     </div>
 
-                    <!-- Customer selects which service they need -->
                     <div class="appointment-field appointment-service">
                         <label for="appointment-service">Service needed</label>
                         <select id="appointment-service" name="service_needed" required>
@@ -81,14 +80,14 @@
                     </div>
                 </div>
 
-                <!-- Submits the request to the server-side handler -->
+             
                 <button class="appointment-submit" type="submit">Request Appointment</button>
             </form>
         </section>
 
  <div class="contact-layout">
 
-            <!-- Contact information -->
+       
             <div class="content-layout">
                 <div class="description">
                     <h2>Contact Us</h2>
