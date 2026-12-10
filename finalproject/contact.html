@@ -2,7 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taufa Auto Care</title>
@@ -11,16 +10,13 @@
 
 <body>
 
-
 <div class="wrapper">
 
-  
     <header>
         <div class="header-title">
             <h1>Taufa Auto Care</h1>
             <p class="tagline">Your Vehicle, Our Responsibility</p>
         </div>
-
         <nav>
             <a href="Home.html">Home</a>
             <a href="service.html">Services</a>
@@ -31,39 +27,40 @@
         </nav>
     </header>
 
-   
+
     <main>
 
-     
+
         <section class="appointment-section" aria-labelledby="appointment-title">
             <h2 id="appointment-title">Request an Appointment</h2>
             <p>Fill out the form to open your email app with your appointment request.</p>
             <p class="appointment-privacy-note">Your email app must be configured to send the request.</p>
 
-         
+
             <form class="appointment-form"
                   action="mailto:elenoa.pomee@gmail.com"
                   method="post"
                   enctype="text/plain">
-            
+
                 <div class="appointment-fields">
-                 
+
                     <div class="appointment-field">
                         <label for="customer-name">Your name</label>
                         <input type="text" id="customer-name" name="customer_name" autocomplete="name" required>
                     </div>
 
-                  
+
                     <div class="appointment-field">
                         <label for="customer-phone">Phone number</label>
                         <input type="tel" id="customer-phone" name="customer_phone" autocomplete="tel" required>
                     </div>
 
-                
+
                     <div class="appointment-field">
                         <label for="appointment-datetime">Preferred date and time</label>
                         <input type="datetime-local" id="appointment-datetime" name="preferred_datetime" required>
                     </div>
+
 
                     <div class="appointment-field appointment-service">
                         <label for="appointment-service">Service needed</label>
@@ -80,14 +77,14 @@
                     </div>
                 </div>
 
-             
+
                 <button class="appointment-submit" type="submit">Request Appointment</button>
             </form>
         </section>
 
  <div class="contact-layout">
 
-       
+
             <div class="content-layout">
                 <div class="description">
                     <h2>Contact Us</h2>

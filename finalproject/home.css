@@ -1,18 +1,17 @@
-/* Download the fonts used for headings and body text */
+
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
 
-/* Include padding and borders in each element's measured width */
+
 * {
     box-sizing: border-box;
 }
 
-/* Default page background and text font */
 body {
     background-color: white;
     font-family: 'Lato', 'Times New Roman', serif;
 }
 
-/* MAIN WEBSITE WRAPPER */
+
 
 .wrapper {
     width: 1200px;
@@ -24,7 +23,7 @@ body {
     overflow: hidden;
 }
 
-/* HEADER */
+
 
 header {
     padding: 20px 30px;
@@ -37,6 +36,7 @@ header {
 }
 
 .header-title {
+
     display: flex;
     flex-direction: column;
 }
@@ -56,7 +56,7 @@ header h1 {
     margin: 5px 0 0;
 }
 
-/* NAVIGATION */
+
 
 header nav {
     display: flex;
@@ -83,14 +83,14 @@ nav a:active {
     color: #263d35;
 }
 
-/* MAIN CONTENT */
+
 
 main {
     padding: 25px 30px;
     min-height: 430px;
 }
 
-/* Homepage welcome banner: photo, dark overlay, and text */
+
 .photo-banner {
     position: relative;
     min-height: 380px;
@@ -101,7 +101,7 @@ main {
     color: white;
 }
 
-/* Darkens the banner photo so its white text is easier to read */
+
 .photo-banner::before {
     position: absolute;
     inset: 0;
@@ -111,6 +111,7 @@ main {
 }
 
 .photo-banner img {
+
     position: absolute;
     inset: 0;
     z-index: 0;
@@ -120,6 +121,7 @@ main {
 }
 
 .photo-banner-text {
+
     position: relative;
     z-index: 2;
     padding: 20px;
@@ -136,7 +138,7 @@ main {
     font-size: 21px;
 }
 
-/* Welcome message between the banner and homepage photo gallery */
+
 .home-intro-message {
     max-width: 850px;
     margin: 24px auto 0;
@@ -152,7 +154,7 @@ main {
     margin: 0;
 }
 
-/* Arranges supporting photos in a row */
+
 .home-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -161,6 +163,7 @@ main {
 }
 
 .home-photo {
+
     position: relative;
     margin: 0;
     overflow: hidden;
@@ -175,7 +178,7 @@ main {
     object-fit: cover;
 }
 
-/* Explanation displayed beneath each photo */
+
 .home-photo figcaption {
     padding: 14px;
     background-color: white;
@@ -193,7 +196,7 @@ main {
     margin: 0;
 }
 
-/* Side-note panels used beside page content */
+
 .right-note, .left-note {
     background-color: whitesmoke;
     border-radius: 16px;
@@ -201,7 +204,7 @@ main {
     padding: 20px;
 }
 
-/* Service-page layout helpers */
+
 
 .center-box {
     min-width: 0;
@@ -213,6 +216,7 @@ main {
 }
 
 .side-layout {
+
     display: grid;
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     gap: 24px;
@@ -227,6 +231,7 @@ main {
 }
 
 .contact-details {
+
     display: grid;
     gap: 8px;
     margin-top: 12px;
@@ -234,6 +239,7 @@ main {
 }
 
 .contact-details p {
+
     margin: 0;
     overflow-wrap: anywhere;
 }
@@ -242,12 +248,12 @@ main {
     color: maroon;
 }
 
-/* Align the description and flip-card grid to the same top edge */
+
 .side-layout .description {
     padding-top: 0;
 }
 
-/* Heading and paragraph text styles */
+
 
 h2 {
     font-family: 'Times New Roman', serif;
@@ -264,7 +270,7 @@ main p {
     margin-bottom: 20px;
 }
 
-/* Grid that holds the service flip cards */
+
 .photogrid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -274,7 +280,7 @@ main p {
     width: 100%;
 }
 
-/* FLIP CARD */
+
 
 .flip-card {
     width: 100%;
@@ -284,7 +290,7 @@ main p {
     position: relative;
 }
 
-/* Keep the checkbox functional while hiding its visual box */
+
 .flip-card input {
     position: absolute;
     opacity: 0;
@@ -292,7 +298,7 @@ main p {
     height: 1px;
 }
 
-/* Front and back faces rotate together when a card is clicked */
+
 .flip-inner {
     display: block;
     width: 100%;
@@ -303,12 +309,12 @@ main p {
     cursor: pointer;
 }
 
-/* Checkbox selection flips the card to show its back */
+
 .flip-card input:checked + .flip-inner {
     transform: rotateY(180deg);
 }
 
-/* FRONT AND BACK DESIGN */
+
 
 .flip-front, .flip-back {
     position: absolute;
@@ -323,7 +329,7 @@ main p {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
 
-/* FRONT SIDE */
+
 
 .flip-front {
     background-color: #faf8f2;
@@ -348,9 +354,10 @@ main p {
     color: #555555;
 }
 
-/* BACK SIDE */
+
 
 .flip-back {
+
     background-color: maroon;
     color: white;
     transform: rotateY(180deg);
@@ -374,14 +381,14 @@ main p {
     margin: 0;
 }
 
-/* Service description panel */
+
 .description {
     padding: 20px;
     background-color: rgba(255, 255, 255, 0.5);
     border-radius: 10px;
 }
 
-/* Appointment form panel: centered, with space around its contents */
+
 .appointment-section {
     width: 100%;
     margin: 0 auto 28px;
@@ -403,7 +410,7 @@ main p {
     color: maroon;
 }
 
-/* Center the short instructions below the form heading */
+
 .appointment-section > p {
     text-align: center;
 }
@@ -413,7 +420,7 @@ main p {
     font-size: 14px;
 }
 
-/* Arrange appointment inputs in three columns on wide screens */
+
 .appointment-fields {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -424,19 +431,19 @@ main p {
     grid-column: span 2;
 }
 
-/* Stack each field's label above its input */
+
 .appointment-field {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-/* Make field names easier to distinguish */
+
 .appointment-field label {
     font-weight: 700;
 }
 
-/* Give text inputs and dropdowns a consistent size and appearance */
+
 .appointment-field input,
 .appointment-field select {
     width: 100%;
@@ -447,7 +454,7 @@ main p {
     font: inherit;
 }
 
-/* Style the form's request button */
+
 .appointment-submit {
     display: block;
     margin: 16px auto 0;
@@ -460,12 +467,12 @@ main p {
     cursor: pointer;
 }
 
-/* Darken the button when the pointer is over it */
+
 .appointment-submit:hover {
     background-color: #5a0000;
 }
 
-/* Location page: map beside the location explanation */
+
 .location-layout {
     display: grid;
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr);
@@ -474,6 +481,7 @@ main p {
 }
 
 .location-panel {
+
     padding: 20px;
     background-color: rgba(255, 255, 255, 0.7);
     border-radius: 10px;
@@ -494,6 +502,7 @@ main p {
 }
 
 .location-map img {
+
     display: block;
     width: 100%;
     height: 420px;
@@ -501,7 +510,7 @@ main p {
     border-radius: 10px;
 }
 
-/* Prices page table */
+
 .price-section {
     padding: 24px;
     background-color: rgba(255, 255, 255, 0.7);
@@ -513,10 +522,12 @@ main p {
 }
 
 .price-table-wrapper {
+
     overflow-x: auto;
 }
 
 .price-table {
+
     width: 100%;
     min-width: 420px;
     border-collapse: collapse;
@@ -541,10 +552,11 @@ main p {
 }
 
 .price-table tbody tr:nth-child(even) {
+
     background-color: #f2f2f2;
 }
 
-/* Workshop page introduction and photo */
+
 .workshop-intro {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -569,6 +581,7 @@ main p {
 }
 
 .video-frame {
+
     position: relative;
     width: 100%;
     margin: 0;
@@ -576,6 +589,7 @@ main p {
 }
 
 .video-frame iframe {
+
     position: absolute;
     inset: 0;
     width: 100%;
@@ -627,6 +641,7 @@ main p {
 }
 
 .workshop-cta {
+
     display: inline-block;
     margin-top: 8px;
     padding: 11px 16px;
@@ -640,7 +655,7 @@ main p {
     background-color: #5a0000;
 }
 
-/* FOOTER */
+
 
 footer {
     padding: 20px;
@@ -660,13 +675,14 @@ footer p {
 }
 
 .footer-links nav {
+
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 5px;
 }
 
-/* Tablet: stack the location panels around a shorter map */
+
 @media (max-width: 900px) {
     header {
         flex-direction: column;
@@ -701,7 +717,7 @@ footer p {
 
 }
 
-/* Tablet and phone layout adjustments */
+
 @media (max-width: 700px) {
     .photo-banner {
         min-height: 300px;
@@ -729,7 +745,7 @@ footer p {
     }
 }
 
-/* Extra spacing and sizing adjustments for small phones */
+
 @media (max-width: 600px) {
 
     .wrapper {
